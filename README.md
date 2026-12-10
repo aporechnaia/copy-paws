@@ -7,7 +7,7 @@ Tested by cats, approved by a dog.
 
 ### 1. Send Emails from Google Sheets Automatically
 
-<a href="https://youtu.be/Am3KZ3-ldVE"><img src="https://img.youtube.com/vi/Am3KZ3-ldVE/mqdefault.jpg" width="480" alt="Send Emails from Google Sheets Automatically"></a>
+<a href="https://youtu.be/Am3KZ3-ldVE"><img src="https://img.youtube.com/vi/Am3KZ3-ldVE/maxresdefault.jpg" width="480" alt="Send Emails from Google Sheets Automatically"></a>
 
 ▶️ [Watch on YouTube](https://youtu.be/Am3KZ3-ldVE) &nbsp;·&nbsp; 📂 [Code + AI prompt](01-send-emails-from-google-sheets)
 
