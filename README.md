@@ -1,6 +1,6 @@
 # Copy Paws 🐾
 
-Code and AI prompts from the [Copy Paws](https://www.youtube.com/@CopyPaws) YouTube channel: office automation for Google Sheets and Excel, step by step. Tested by cats, approved by a dog.
+Code and AI prompts from the [Copy Paws](https://www.youtube.com/@CopyPawsDev) YouTube channel: office automation for Google Sheets and Excel, step by step. Tested by cats, approved by a dog.
 
 ## Videos
 
