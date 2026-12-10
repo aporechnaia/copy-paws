@@ -1,12 +1,17 @@
 # Copy Paws 🐾
 
-Code and AI prompts from the [Copy Paws](https://www.youtube.com/@CopyPawsDev) YouTube channel: office automation for Google Sheets and Excel, step by step. Tested by cats, approved by a dog.
+Code and AI prompts from the [Copy Paws](https://www.youtube.com/@CopyPaws) YouTube channel: office automation for Google Sheets and Excel, step by step.
+Tested by cats, approved by a dog.
 
 ## Videos
 
-| # | Video | Folder |
-|---|-------|--------|
-| 1 | [![](https://img.youtube.com/vi/Am3KZ3-ldVE/mqdefault.jpg)](https://youtu.be/Am3KZ3-ldVE)<br>Send Emails from Google Sheets Automatically | [01-send-emails-from-google-sheets](01-send-emails-from-google-sheets) |
+### 1. Send Emails from Google Sheets Automatically
+
+<a href="https://youtu.be/Am3KZ3-ldVE"><img src="https://img.youtube.com/vi/Am3KZ3-ldVE/mqdefault.jpg" width="480" alt="Send Emails from Google Sheets Automatically"></a>
+
+▶️ [Watch on YouTube](https://youtu.be/Am3KZ3-ldVE) &nbsp;·&nbsp; 📂 [Code + AI prompt](01-send-emails-from-google-sheets)
+
+---
 
 ## Need an automation built for your business?
 
