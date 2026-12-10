@@ -2,7 +2,7 @@
 
 Code and AI prompt from the Copy Paws video.
 
-[![Watch the video](https://img.youtube.com/vi/Am3KZ3-ldVE/hqdefault.jpg)](https://youtu.be/Am3KZ3-ldVE)
+[![Watch the video](https://img.youtube.com/vi/Am3KZ3-ldVE/maxresdefault.jpg)](https://youtu.be/Am3KZ3-ldVE)
 
 [![Watch on YouTube](https://img.shields.io/badge/Watch_on-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/Am3KZ3-ldVE)
 
